@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="BaoCaoDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="BaoCaoDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="BangDiemMonHoc">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaLop" type="xs:string" minOccurs="0" />
+              <xs:element name="TenLop" type="xs:string" minOccurs="0" />
+              <xs:element name="KhoiLop" type="xs:int" minOccurs="0" />
+              <xs:element name="NamHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="MaMonHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="TenMonHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="MaHocSinh" type="xs:string" minOccurs="0" />
+              <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+              <xs:element name="MaDiem" type="xs:int" minOccurs="0" />
+              <xs:element name="MaLoaiDiem" type="xs:string" minOccurs="0" />
+              <xs:element name="TenLoaiDiem" type="xs:string" minOccurs="0" />
+              <xs:element name="HeSo" type="xs:double" minOccurs="0" />
+              <xs:element name="DiemSo" type="xs:double" minOccurs="0" />
+              <xs:element name="NgayKiemTra" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DiemTBMon" type="xs:double" minOccurs="0" />
+              <xs:element name="HocKy" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="TongKetLop">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaLop" type="xs:string" minOccurs="0" />
+              <xs:element name="TenLop" type="xs:string" minOccurs="0" />
+              <xs:element name="KhoiLop" type="xs:int" minOccurs="0" />
+              <xs:element name="NamHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="MaHocSinh" type="xs:string" minOccurs="0" />
+              <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+              <xs:element name="NgaySinh" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="GioiTinhText" type="xs:string" minOccurs="0" />
+              <xs:element name="HanhKiem" type="xs:string" minOccurs="0" />
+              <xs:element name="DiemTB" type="xs:double" minOccurs="0" />
+              <xs:element name="HocLuc" type="xs:string" minOccurs="0" />
+              <xs:element name="XepLoai" type="xs:string" minOccurs="0" />
+              <xs:element name="HocKy" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PhieuKetQuaHocSinh">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaHocSinh" type="xs:string" minOccurs="0" />
+              <xs:element name="HoTen" type="xs:string" minOccurs="0" />
+              <xs:element name="NgaySinh" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="GioiTinhText" type="xs:string" minOccurs="0" />
+              <xs:element name="MaLop" type="xs:string" minOccurs="0" />
+              <xs:element name="TenLop" type="xs:string" minOccurs="0" />
+              <xs:element name="KhoiLop" type="xs:int" minOccurs="0" />
+              <xs:element name="NamHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="MaMonHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="TenMonHoc" type="xs:string" minOccurs="0" />
+              <xs:element name="DiemTBMon" type="xs:double" minOccurs="0" />
+              <xs:element name="SoDauDiem" type="xs:int" minOccurs="0" />
+              <xs:element name="HanhKiem" type="xs:string" minOccurs="0" />
+              <xs:element name="DiemTB" type="xs:double" minOccurs="0" />
+              <xs:element name="HocLuc" type="xs:string" minOccurs="0" />
+              <xs:element name="XepLoai" type="xs:string" minOccurs="0" />
+              <xs:element name="HocKy" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
